@@ -2421,13 +2421,13 @@
     "thumbnail_url": "https://standardebooks.org/ebooks/mack-reynolds/short-fiction/downloads/cover-thumbnail.jpg"
   },
   {
-    "id": "emile-gaboriau_file-no-113_james-r-osgood-co",
+    "id": "emile-gaboriau_file-no-113_james-r-osgood-and-company",
     "title": "File No. 113",
     "author": "Émile Gaboriau",
-    "translators": "James R. Osgood & Co",
-    "url": "https://standardebooks.org/ebooks/emile-gaboriau/file-no-113/james-r-osgood-co",
-    "cover_url": "https://standardebooks.org/ebooks/emile-gaboriau/file-no-113/james-r-osgood-co/downloads/cover.jpg",
-    "thumbnail_url": "https://standardebooks.org/ebooks/emile-gaboriau/file-no-113/james-r-osgood-co/downloads/cover-thumbnail.jpg"
+    "translators": "James R. Osgood and Company",
+    "url": "https://standardebooks.org/ebooks/emile-gaboriau/file-no-113/james-r-osgood-and-company",
+    "cover_url": "https://standardebooks.org/ebooks/emile-gaboriau/file-no-113/james-r-osgood-and-company/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/emile-gaboriau/file-no-113/james-r-osgood-and-company/downloads/cover-thumbnail.jpg"
   },
   {
     "id": "charles-babbage_passages-from-the-life-of-a-philosopher",
@@ -5166,13 +5166,13 @@
     "thumbnail_url": "https://standardebooks.org/ebooks/lord-dunsany/the-king-of-elflands-daughter/downloads/cover-thumbnail.jpg"
   },
   {
-    "id": "jules-verne_the-survivors-of-the-chancellor_ellen-frewer",
+    "id": "jules-verne_the-survivors-of-the-chancellor_ellen-e-frewer",
     "title": "The Survivors of the Chancellor",
     "author": "Jules Verne",
-    "translators": "Ellen Frewer",
-    "url": "https://standardebooks.org/ebooks/jules-verne/the-survivors-of-the-chancellor/ellen-frewer",
-    "cover_url": "https://standardebooks.org/ebooks/jules-verne/the-survivors-of-the-chancellor/ellen-frewer/downloads/cover.jpg",
-    "thumbnail_url": "https://standardebooks.org/ebooks/jules-verne/the-survivors-of-the-chancellor/ellen-frewer/downloads/cover-thumbnail.jpg"
+    "translators": "Ellen E. Frewer",
+    "url": "https://standardebooks.org/ebooks/jules-verne/the-survivors-of-the-chancellor/ellen-e-frewer",
+    "cover_url": "https://standardebooks.org/ebooks/jules-verne/the-survivors-of-the-chancellor/ellen-e-frewer/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/jules-verne/the-survivors-of-the-chancellor/ellen-e-frewer/downloads/cover-thumbnail.jpg"
   },
   {
     "id": "adam-smith_the-wealth-of-nations",
@@ -10548,13 +10548,13 @@
     "thumbnail_url": "https://standardebooks.org/ebooks/michael-arlen/the-green-hat/downloads/cover-thumbnail.jpg"
   },
   {
-    "id": "jules-verne_the-fur-country_n-danvers",
+    "id": "jules-verne_the-fur-country_nancy-bell",
     "title": "The Fur Country",
     "author": "Jules Verne",
-    "translators": "N. D’Anvers",
-    "url": "https://standardebooks.org/ebooks/jules-verne/the-fur-country/n-danvers",
-    "cover_url": "https://standardebooks.org/ebooks/jules-verne/the-fur-country/n-danvers/downloads/cover.jpg",
-    "thumbnail_url": "https://standardebooks.org/ebooks/jules-verne/the-fur-country/n-danvers/downloads/cover-thumbnail.jpg"
+    "translators": "Nancy Bell",
+    "url": "https://standardebooks.org/ebooks/jules-verne/the-fur-country/nancy-bell",
+    "cover_url": "https://standardebooks.org/ebooks/jules-verne/the-fur-country/nancy-bell/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/jules-verne/the-fur-country/nancy-bell/downloads/cover-thumbnail.jpg"
   },
   {
     "id": "john-buchan_midwinter",
@@ -13876,5 +13876,32 @@
     "url": "https://standardebooks.org/ebooks/carolyn-wells/the-gold-bag",
     "cover_url": "https://standardebooks.org/ebooks/carolyn-wells/the-gold-bag/downloads/cover.jpg",
     "thumbnail_url": "https://standardebooks.org/ebooks/carolyn-wells/the-gold-bag/downloads/cover-thumbnail.jpg"
+  },
+  {
+    "id": "henry-seton-merriman_with-edged-tools",
+    "title": "With Edged Tools",
+    "author": "Henry Seton Merriman",
+    "translators": null,
+    "url": "https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools",
+    "cover_url": "https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools/downloads/cover-thumbnail.jpg"
+  },
+  {
+    "id": "edgar-rice-burroughs_the-cave-girl",
+    "title": "The Cave Girl",
+    "author": "Edgar Rice Burroughs",
+    "translators": null,
+    "url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl",
+    "cover_url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl/downloads/cover-thumbnail.jpg"
+  },
+  {
+    "id": "arthur-conan-doyle_sir-nigel",
+    "title": "Sir Nigel",
+    "author": "Arthur Conan Doyle",
+    "translators": null,
+    "url": "https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel",
+    "cover_url": "https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel/downloads/cover-thumbnail.jpg"
   }
 ]
