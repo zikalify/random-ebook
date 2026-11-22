@@ -13903,5 +13903,32 @@
     "url": "https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel",
     "cover_url": "https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel/downloads/cover.jpg",
     "thumbnail_url": "https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel/downloads/cover-thumbnail.jpg"
+  },
+  {
+    "id": "edgar-rice-burroughs_a-fighting-man-of-mars",
+    "title": "A Fighting Man of Mars",
+    "author": "Edgar Rice Burroughs",
+    "translators": null,
+    "url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars",
+    "cover_url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars/downloads/cover-thumbnail.jpg"
+  },
+  {
+    "id": "henry-wade_the-duke-of-yorks-steps",
+    "title": "The Duke of York’s Steps",
+    "author": "Henry Wade",
+    "translators": null,
+    "url": "https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps",
+    "cover_url": "https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps/downloads/cover-thumbnail.jpg"
+  },
+  {
+    "id": "italo-svevo_confessions-of-zeno_beryl-de-zoete",
+    "title": "Confessions of Zeno",
+    "author": "Italo Svevo",
+    "translators": "Beryl De Zoete",
+    "url": "https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete",
+    "cover_url": "https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete/downloads/cover-thumbnail.jpg"
   }
 ]
