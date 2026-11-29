@@ -5130,13 +5130,13 @@
     "thumbnail_url": "https://standardebooks.org/ebooks/leo-tolstoy/resurrection/louise-maude/downloads/cover-thumbnail.jpg"
   },
   {
-    "id": "jules-verne_from-the-earth-to-the-moon_ward-lock-co",
+    "id": "jules-verne_from-the-earth-to-the-moon_louis-mercier",
     "title": "From the Earth to the Moon",
     "author": "Jules Verne",
-    "translators": "Ward, Lock & Co",
-    "url": "https://standardebooks.org/ebooks/jules-verne/from-the-earth-to-the-moon/ward-lock-co",
-    "cover_url": "https://standardebooks.org/ebooks/jules-verne/from-the-earth-to-the-moon/ward-lock-co/downloads/cover.jpg",
-    "thumbnail_url": "https://standardebooks.org/ebooks/jules-verne/from-the-earth-to-the-moon/ward-lock-co/downloads/cover-thumbnail.jpg"
+    "translators": "Louis Mercier",
+    "url": "https://standardebooks.org/ebooks/jules-verne/from-the-earth-to-the-moon/louis-mercier",
+    "cover_url": "https://standardebooks.org/ebooks/jules-verne/from-the-earth-to-the-moon/louis-mercier/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/jules-verne/from-the-earth-to-the-moon/louis-mercier/downloads/cover-thumbnail.jpg"
   },
   {
     "id": "anthony-trollope_doctor-thorne",
@@ -5193,13 +5193,13 @@
     "thumbnail_url": "https://standardebooks.org/ebooks/pedro-carolino_jose-da-fonseca/english-as-she-is-spoke/downloads/cover-thumbnail.jpg"
   },
   {
-    "id": "jules-verne_round-the-moon_ward-lock-co",
+    "id": "jules-verne_round-the-moon_louis-mercier",
     "title": "Round the Moon",
     "author": "Jules Verne",
-    "translators": "Ward, Lock & Co",
-    "url": "https://standardebooks.org/ebooks/jules-verne/round-the-moon/ward-lock-co",
-    "cover_url": "https://standardebooks.org/ebooks/jules-verne/round-the-moon/ward-lock-co/downloads/cover.jpg",
-    "thumbnail_url": "https://standardebooks.org/ebooks/jules-verne/round-the-moon/ward-lock-co/downloads/cover-thumbnail.jpg"
+    "translators": "Louis Mercier",
+    "url": "https://standardebooks.org/ebooks/jules-verne/round-the-moon/louis-mercier",
+    "cover_url": "https://standardebooks.org/ebooks/jules-verne/round-the-moon/louis-mercier/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/jules-verne/round-the-moon/louis-mercier/downloads/cover-thumbnail.jpg"
   },
   {
     "id": "robert-sheckley_short-fiction",
