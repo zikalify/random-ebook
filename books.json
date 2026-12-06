@@ -13930,5 +13930,32 @@
     "url": "https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete",
     "cover_url": "https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete/downloads/cover.jpg",
     "thumbnail_url": "https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete/downloads/cover-thumbnail.jpg"
+  },
+  {
+    "id": "david-hume_an-enquiry-concerning-the-principles-of-morals",
+    "title": "An Enquiry Concerning the Principles of Morals",
+    "author": "David Hume",
+    "translators": null,
+    "url": "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals",
+    "cover_url": "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-the-principles-of-morals/downloads/cover-thumbnail.jpg"
+  },
+  {
+    "id": "ann-radcliffe_the-italian",
+    "title": "The Italian",
+    "author": "Ann Radcliffe",
+    "translators": null,
+    "url": "https://standardebooks.org/ebooks/ann-radcliffe/the-italian",
+    "cover_url": "https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/ann-radcliffe/the-italian/downloads/cover-thumbnail.jpg"
+  },
+  {
+    "id": "a-a-milne_when-we-were-very-young",
+    "title": "When We Were Very Young",
+    "author": "A. A. Milne",
+    "translators": null,
+    "url": "https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young",
+    "cover_url": "https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/a-a-milne/when-we-were-very-young/downloads/cover-thumbnail.jpg"
   }
 ]
