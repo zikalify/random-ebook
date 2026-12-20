@@ -13966,5 +13966,41 @@
     "url": "https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed",
     "cover_url": "https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed/downloads/cover.jpg",
     "thumbnail_url": "https://standardebooks.org/ebooks/sutton-e-griggs/overshadowed/downloads/cover-thumbnail.jpg"
+  },
+  {
+    "id": "nancy-prince_a-narrative-of-the-life-and-travels-of-mrs-nancy-prince",
+    "title": "A Narrative of the Life and Travels of Mrs. Nancy Prince",
+    "author": "Nancy Prince",
+    "translators": null,
+    "url": "https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince",
+    "cover_url": "https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/nancy-prince/a-narrative-of-the-life-and-travels-of-mrs-nancy-prince/downloads/cover-thumbnail.jpg"
+  },
+  {
+    "id": "l-frank-baum_the-emerald-city-of-oz",
+    "title": "The Emerald City of Oz",
+    "author": "L. Frank Baum",
+    "translators": null,
+    "url": "https://standardebooks.org/ebooks/l-frank-baum/the-emerald-city-of-oz",
+    "cover_url": "https://standardebooks.org/ebooks/l-frank-baum/the-emerald-city-of-oz/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/l-frank-baum/the-emerald-city-of-oz/downloads/cover-thumbnail.jpg"
+  },
+  {
+    "id": "sabine-baring-gould_mehalah",
+    "title": "Mehalah",
+    "author": "Sabine Baring-Gould",
+    "translators": null,
+    "url": "https://standardebooks.org/ebooks/sabine-baring-gould/mehalah",
+    "cover_url": "https://standardebooks.org/ebooks/sabine-baring-gould/mehalah/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/sabine-baring-gould/mehalah/downloads/cover-thumbnail.jpg"
+  },
+  {
+    "id": "theodore-roosevelt_outdoor-pastimes-of-an-american-hunter",
+    "title": "Outdoor Pastimes of an American Hunter",
+    "author": "Theodore Roosevelt",
+    "translators": null,
+    "url": "https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter",
+    "cover_url": "https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter/downloads/cover.jpg",
+    "thumbnail_url": "https://standardebooks.org/ebooks/theodore-roosevelt/outdoor-pastimes-of-an-american-hunter/downloads/cover-thumbnail.jpg"
   }
 ]
